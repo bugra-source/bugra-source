@@ -39,4 +39,4 @@ Also open to Cybersecurity and Mobile / Game Development roles.
 Turkish (native) · English (B1–B2) · German (A1–A2)
 
 ### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/hasan-bugra-kibik-ceng) · hasanbugraceng@gmail.com
+[LinkedIn](https://www.linkedin.com/in/hasan-bugra-kibik-eng) · hasanbugraceng@gmail.com
